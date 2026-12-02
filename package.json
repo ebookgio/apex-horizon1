@@ -1,0 +1,17 @@
+{
+  "name": "apex-horizon",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "libs": "node scripts/copy-libs.js",
+    "postinstall": "node scripts/copy-libs.js"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "three": "0.128.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

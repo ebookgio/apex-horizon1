@@ -1,0 +1,7 @@
+{
+  "appId": "com.apexhorizon.game",
+  "appName": "Apex Horizon",
+  "webDir": "www",
+  "backgroundColor": "#0b0e14",
+  "server": { "androidScheme": "https" }
+}
